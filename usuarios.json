@@ -1,0 +1,17 @@
+{
+  "+5511999999999": {
+    "pedidos": 2,
+    "plano": "free",
+    "validade": null
+  },
+  "+5521998888888": {
+    "pedidos": 5,
+    "plano": "premium",
+    "validade": "2025-07-21"
+  },
+  "559185464442": {
+    "pedidos": 2,
+    "plano": "free",
+    "validade": null
+  }
+}
